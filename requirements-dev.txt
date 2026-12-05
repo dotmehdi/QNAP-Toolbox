@@ -1,0 +1,8 @@
+# Outils de développement : tests, analyse statique, audit des dépendances, packaging
+-r requirements.txt
+pytest>=8,<10
+ruff>=0.6
+bandit>=1.7
+pip-audit>=2.7
+pyinstaller>=6.5,<7
+pytest-cov>=5

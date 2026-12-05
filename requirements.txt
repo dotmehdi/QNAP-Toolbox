@@ -1,0 +1,15 @@
+# Dépendances d'exécution (bornes hautes : pas de saut de version majeure non testé)
+PySide6>=6.6,<7
+paramiko>=3.4,<6
+keyring>=24.0,<26
+anthropic>=0.40,<1
+google-genai>=1.0,<3
+defusedxml>=0.7,<1
+
+# Planchers de sécurité (dépendances transitives embarquées dans l'exe).
+# Vérifier avec `pip-audit` avant chaque build.
+cryptography>=50.0   # chiffrement SSH (paramiko) — PYSEC-2026-3552/3553/3554
+pyasn1>=0.6.5        # google-auth — PYSEC-2026-3455/3456/3457, CVE-2026-119194..119197
+anyio>=4.14.2        # httpx / SDK IA — CVE-2026-63374, CVE-2026-64847
+urllib3>=2.8.0       # PYSEC-2026-4175/4176/4177 (via google-auth / requests)
+certifi>=2026.10.18  # PYSEC-2026-4320

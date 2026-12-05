@@ -1,0 +1,16 @@
+# Environnement & artefacts
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+ios-build/
+.pytest_cache/
+.ruff_cache/
+# L'app iOS est un dépôt Git distinct
+ios/
+graphify-out/
+.coverage
+coverage.xml
+htmlcov/
